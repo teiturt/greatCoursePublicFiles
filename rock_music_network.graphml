@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="node" attr.name="length_of_content" attr.type="long" />
+  <graph edgedefault="directed">
+    <node id="Blink-182">
+      <data key="d0">12400</data>
+    </node>
+    <node id="U2">
+      <data key="d0">24877</data>
+    </node>
+    <node id="Metallica">
+      <data key="d0">18037</data>
+    </node>
+    <node id="Paramore">
+      <data key="d0">12498</data>
+    </node>
+    <node id="Radiohead">
+      <data key="d0">18967</data>
+    </node>
+    <node id="Pantera">
+      <data key="d0">12006</data>
+    </node>
+    <node id="Slayer">
+      <data key="d0">15941</data>
+    </node>
+    <node id="Megadeth">
+      <data key="d0">17655</data>
+    </node>
+    <node id="Soundgarden">
+      <data key="d0">12925</data>
+    </node>
+    <node id="Sepultura">
+      <data key="d0">9194</data>
+    </node>
+    <node id="Godsmack">
+      <data key="d0">6969</data>
+    </node>
+    <node id="P.O.D.">
+      <data key="d0">5440</data>
+    </node>
+    <node id="Mudvayne">
+      <data key="d0">4113</data>
+    </node>
+    <node id="Aerosmith">
+      <data key="d0">19424</data>
+    </node>
+    <node id="Motörhead">
+      <data key="d0">15513</data>
+    </node>
+    <node id="Korn">
+      <data key="d0">15246</data>
+    </node>
+    <node id="Hinder">
+      <data key="d0">4624</data>
+    </node>
+    <node id="Nickelback">
+      <data key="d0">7815</data>
+    </node>
+    <node id="R.E.M.">
+      <data key="d0">13209</data>
+    </node>
+    <node id="Beck">
+      <data key="d0">12178</data>
+    </node>
+    <node id="Queensrÿche">
+      <data key="d0">9036</data>
+    </node>
+    <node id="Whitesnake">
+      <data key="d0">20087</data>
+    </node>
+    <node id="Ratt">
+      <data key="d0">5072</data>
+    </node>
+    <node id="INXS">
+      <data key="d0">9912</data>
+    </node>
+    <node id="Shinedown">
+      <data key="d0">7727</data>
+    </node>
+    <node id="Buckcherry">
+      <data key="d0">3325</data>
+    </node>
+    <node id="Run-DMC">
+      <data key="d0">6570</data>
+    </node>
+    <node id="Deftones">
+      <data key="d0">11948</data>
+    </node>
+    <node id="Evanescence">
+      <data key="d0">16508</data>
+    </node>
+    <node id="Staind">
+      <data key="d0">4782</data>
+    </node>
+    <node id="Rammstein">
+      <data key="d0">12680</data>
+    </node>
+    <node id="Halestorm">
+      <data key="d0">3815</data>
+    </node>
+    <node id="Volbeat">
+      <data key="d0">3664</data>
+    </node>
+    <node id="Ramones">
+      <data key="d0">12208</data>
+    </node>
+    <node id="Silverchair">
+      <data key="d0">10209</data>
+    </node>
+    <node id="Coldplay">
+      <data key="d0">23906</data>
+    </node>
+    <node id="Slade">
+      <data key="d0">15539</data>
+    </node>
+    <node id="Seether">
+      <data key="d0">5098</data>
+    </node>
+    <node id="Morrissey">
+      <data key="d0">20978</data>
+    </node>
+    <node id="Weezer">
+      <data key="d0">15043</data>
+    </node>
+    <node id="FireHouse">
+      <data key="d0">2702</data>
+    </node>
+    <node id="Audioslave">
+      <data key="d0">8032</data>
+    </node>
+    <node id="10cc">
+      <data key="d0">8784</data>
+    </node>
+    <node id="ABBA">
+      <data key="d0">17841</data>
+    </node>
+    <node id="Starset">
+      <data key="d0">5082</data>
+    </node>
+    <node id="Parliament-Funkadelic">
+      <data key="d0">4261</data>
+    </node>
+    <node id="Funkadelic">
+      <data key="d0">2300</data>
+    </node>
+    <node id="Everlast">
+      <data key="d0">3150</data>
+    </node>
+    <edge source="Blink-182" target="U2" />
+    <edge source="Blink-182" target="Metallica" />
+    <edge source="Blink-182" target="Paramore" />
+    <edge source="Blink-182" target="Radiohead" />
+    <edge source="U2" target="Ramones" />
+    <edge source="Metallica" target="Megadeth" />
+    <edge source="Metallica" target="Slayer" />
+    <edge source="Metallica" target="Ratt" />
+    <edge source="Metallica" target="Aerosmith" />
+    <edge source="Metallica" target="Blink-182" />
+    <edge source="Metallica" target="Godsmack" />
+    <edge source="Metallica" target="Volbeat" />
+    <edge source="Metallica" target="Coldplay" />
+    <edge source="Metallica" target="Motörhead" />
+    <edge source="Metallica" target="Ramones" />
+    <edge source="Metallica" target="Korn" />
+    <edge source="Metallica" target="Staind" />
+    <edge source="Paramore" target="Weezer" />
+    <edge source="Paramore" target="Deftones" />
+    <edge source="Paramore" target="Blink-182" />
+    <edge source="Paramore" target="Ramones" />
+    <edge source="Paramore" target="U2" />
+    <edge source="Radiohead" target="Beck" />
+    <edge source="Radiohead" target="R.E.M." />
+    <edge source="Radiohead" target="U2" />
+    <edge source="Radiohead" target="Coldplay" />
+    <edge source="Pantera" target="Metallica" />
+    <edge source="Pantera" target="Slayer" />
+    <edge source="Pantera" target="Megadeth" />
+    <edge source="Pantera" target="Soundgarden" />
+    <edge source="Pantera" target="Sepultura" />
+    <edge source="Pantera" target="Godsmack" />
+    <edge source="Pantera" target="P.O.D." />
+    <edge source="Pantera" target="Mudvayne" />
+    <edge source="Pantera" target="Aerosmith" />
+    <edge source="Pantera" target="Motörhead" />
+    <edge source="Pantera" target="Korn" />
+    <edge source="Slayer" target="Metallica" />
+    <edge source="Slayer" target="Megadeth" />
+    <edge source="Slayer" target="Motörhead" />
+    <edge source="Slayer" target="Sepultura" />
+    <edge source="Slayer" target="Pantera" />
+    <edge source="Slayer" target="Volbeat" />
+    <edge source="Slayer" target="Aerosmith" />
+    <edge source="Megadeth" target="Slayer" />
+    <edge source="Megadeth" target="Metallica" />
+    <edge source="Megadeth" target="Pantera" />
+    <edge source="Megadeth" target="Aerosmith" />
+    <edge source="Megadeth" target="Korn" />
+    <edge source="Megadeth" target="Motörhead" />
+    <edge source="Megadeth" target="Volbeat" />
+    <edge source="Megadeth" target="Halestorm" />
+    <edge source="Megadeth" target="Queensrÿche" />
+    <edge source="Megadeth" target="Ramones" />
+    <edge source="Megadeth" target="Sepultura" />
+    <edge source="Soundgarden" target="Audioslave" />
+    <edge source="Soundgarden" target="Metallica" />
+    <edge source="Soundgarden" target="Ramones" />
+    <edge source="Soundgarden" target="Evanescence" />
+    <edge source="Sepultura" target="Motörhead" />
+    <edge source="Sepultura" target="Slayer" />
+    <edge source="Sepultura" target="Megadeth" />
+    <edge source="Sepultura" target="Pantera" />
+    <edge source="Sepultura" target="Ramones" />
+    <edge source="Sepultura" target="Metallica" />
+    <edge source="Sepultura" target="Whitesnake" />
+    <edge source="Sepultura" target="U2" />
+    <edge source="Sepultura" target="Korn" />
+    <edge source="Sepultura" target="Deftones" />
+    <edge source="Godsmack" target="Evanescence" />
+    <edge source="Godsmack" target="Metallica" />
+    <edge source="Godsmack" target="Staind" />
+    <edge source="Godsmack" target="Aerosmith" />
+    <edge source="Godsmack" target="Pantera" />
+    <edge source="P.O.D." target="Shinedown" />
+    <edge source="P.O.D." target="Buckcherry" />
+    <edge source="P.O.D." target="Run-DMC" />
+    <edge source="P.O.D." target="U2" />
+    <edge source="P.O.D." target="Metallica" />
+    <edge source="Mudvayne" target="Slayer" />
+    <edge source="Mudvayne" target="Metallica" />
+    <edge source="Mudvayne" target="Audioslave" />
+    <edge source="Mudvayne" target="Pantera" />
+    <edge source="Mudvayne" target="Korn" />
+    <edge source="Mudvayne" target="Deftones" />
+    <edge source="Aerosmith" target="Run-DMC" />
+    <edge source="Aerosmith" target="Metallica" />
+    <edge source="Aerosmith" target="Ratt" />
+    <edge source="Aerosmith" target="Radiohead" />
+    <edge source="Aerosmith" target="Staind" />
+    <edge source="Aerosmith" target="Godsmack" />
+    <edge source="Aerosmith" target="U2" />
+    <edge source="Motörhead" target="Metallica" />
+    <edge source="Motörhead" target="Ramones" />
+    <edge source="Motörhead" target="Sepultura" />
+    <edge source="Motörhead" target="Megadeth" />
+    <edge source="Motörhead" target="Volbeat" />
+    <edge source="Motörhead" target="Slayer" />
+    <edge source="Korn" target="Deftones" />
+    <edge source="Korn" target="Run-DMC" />
+    <edge source="Korn" target="Metallica" />
+    <edge source="Korn" target="Mudvayne" />
+    <edge source="Korn" target="Evanescence" />
+    <edge source="Korn" target="Staind" />
+    <edge source="Korn" target="Sepultura" />
+    <edge source="Korn" target="Pantera" />
+    <edge source="Hinder" target="Nickelback" />
+    <edge source="Hinder" target="Soundgarden" />
+    <edge source="Hinder" target="Aerosmith" />
+    <edge source="Nickelback" target="Metallica" />
+    <edge source="Nickelback" target="Pantera" />
+    <edge source="Nickelback" target="Seether" />
+    <edge source="Nickelback" target="Hinder" />
+    <edge source="Nickelback" target="Shinedown" />
+    <edge source="Nickelback" target="Buckcherry" />
+    <edge source="Nickelback" target="Slayer" />
+    <edge source="Nickelback" target="U2" />
+    <edge source="R.E.M." target="Beck" />
+    <edge source="R.E.M." target="U2" />
+    <edge source="R.E.M." target="Radiohead" />
+    <edge source="Beck" target="Radiohead" />
+    <edge source="Beck" target="INXS" />
+    <edge source="Beck" target="R.E.M." />
+    <edge source="Queensrÿche" target="Whitesnake" />
+    <edge source="Queensrÿche" target="Ratt" />
+    <edge source="Queensrÿche" target="Metallica" />
+    <edge source="Queensrÿche" target="U2" />
+    <edge source="Whitesnake" target="Ratt" />
+    <edge source="Ratt" target="Whitesnake" />
+    <edge source="Ratt" target="Aerosmith" />
+    <edge source="Ratt" target="Megadeth" />
+    <edge source="Ratt" target="Slayer" />
+    <edge source="Shinedown" target="Seether" />
+    <edge source="Shinedown" target="Halestorm" />
+    <edge source="Shinedown" target="Godsmack" />
+    <edge source="Shinedown" target="Metallica" />
+    <edge source="Shinedown" target="Soundgarden" />
+    <edge source="Buckcherry" target="Soundgarden" />
+    <edge source="Buckcherry" target="Pantera" />
+    <edge source="Buckcherry" target="Deftones" />
+    <edge source="Run-DMC" target="Aerosmith" />
+    <edge source="Run-DMC" target="Korn" />
+    <edge source="Deftones" target="Radiohead" />
+    <edge source="Deftones" target="Metallica" />
+    <edge source="Deftones" target="Korn" />
+    <edge source="Deftones" target="Sepultura" />
+    <edge source="Deftones" target="Staind" />
+    <edge source="Deftones" target="Weezer" />
+    <edge source="Deftones" target="Paramore" />
+    <edge source="Evanescence" target="Korn" />
+    <edge source="Evanescence" target="Aerosmith" />
+    <edge source="Evanescence" target="Deftones" />
+    <edge source="Evanescence" target="Seether" />
+    <edge source="Evanescence" target="Halestorm" />
+    <edge source="Evanescence" target="Soundgarden" />
+    <edge source="Evanescence" target="Pantera" />
+    <edge source="Staind" target="Korn" />
+    <edge source="Staind" target="Pantera" />
+    <edge source="Staind" target="Soundgarden" />
+    <edge source="Staind" target="Deftones" />
+    <edge source="Staind" target="P.O.D." />
+    <edge source="Staind" target="Nickelback" />
+    <edge source="Staind" target="Godsmack" />
+    <edge source="Staind" target="Halestorm" />
+    <edge source="Staind" target="Shinedown" />
+    <edge source="Staind" target="Metallica" />
+    <edge source="Staind" target="Slayer" />
+    <edge source="Staind" target="Sepultura" />
+    <edge source="Staind" target="Whitesnake" />
+    <edge source="Rammstein" target="Korn" />
+    <edge source="Halestorm" target="Shinedown" />
+    <edge source="Halestorm" target="Evanescence" />
+    <edge source="Volbeat" target="Metallica" />
+    <edge source="Volbeat" target="Megadeth" />
+    <edge source="Volbeat" target="Slayer" />
+    <edge source="Volbeat" target="Motörhead" />
+    <edge source="Ramones" target="10cc" />
+    <edge source="Ramones" target="Motörhead" />
+    <edge source="Ramones" target="Soundgarden" />
+    <edge source="Ramones" target="Blink-182" />
+    <edge source="Ramones" target="Metallica" />
+    <edge source="Ramones" target="U2" />
+    <edge source="Silverchair" target="INXS" />
+    <edge source="Silverchair" target="Ramones" />
+    <edge source="Silverchair" target="Soundgarden" />
+    <edge source="Coldplay" target="R.E.M." />
+    <edge source="Coldplay" target="U2" />
+    <edge source="Coldplay" target="Radiohead" />
+    <edge source="Slade" target="Aerosmith" />
+    <edge source="Seether" target="Staind" />
+    <edge source="Seether" target="Evanescence" />
+    <edge source="Seether" target="Nickelback" />
+    <edge source="Seether" target="Deftones" />
+    <edge source="Morrissey" target="Ramones" />
+    <edge source="Morrissey" target="R.E.M." />
+    <edge source="Weezer" target="Blink-182" />
+    <edge source="Weezer" target="Radiohead" />
+    <edge source="Weezer" target="Metallica" />
+    <edge source="Weezer" target="Slayer" />
+    <edge source="Weezer" target="Paramore" />
+    <edge source="FireHouse" target="Ratt" />
+    <edge source="Audioslave" target="Soundgarden" />
+    <edge source="Audioslave" target="Funkadelic" />
+    <edge source="Audioslave" target="U2" />
+    <edge source="10cc" target="Ramones" />
+    <edge source="10cc" target="ABBA" />
+    <edge source="ABBA" target="U2" />
+    <edge source="Starset" target="Seether" />
+    <edge source="Starset" target="Shinedown" />
+    <edge source="Starset" target="Halestorm" />
+    <edge source="Starset" target="Deftones" />
+    <edge source="Parliament-Funkadelic" target="Funkadelic" />
+    <edge source="Funkadelic" target="Parliament-Funkadelic" />
+    <edge source="Everlast" target="Ramones" />
+    <edge source="Everlast" target="Run-DMC" />
+  </graph>
+</graphml>
